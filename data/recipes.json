@@ -1,0 +1,26 @@
+[
+  {
+    "id": "dry_fried_beef_ho_fun",
+    "name": "干炒牛河",
+    "station": "wok",
+    "ingredients": ["rice_noodle", "beef", "bean_sprout", "scallion"],
+    "base_price": 48,
+    "cook_time": 5.0
+  },
+  {
+    "id": "garlic_water_spinach",
+    "name": "蒜蓉炒通菜",
+    "station": "wok",
+    "ingredients": ["water_spinach", "garlic"],
+    "base_price": 38,
+    "cook_time": 4.0
+  },
+  {
+    "id": "century_egg_pork_congee",
+    "name": "皮蛋瘦肉粥",
+    "station": "claypot",
+    "ingredients": ["rice", "century_egg", "pork", "scallion"],
+    "base_price": 42,
+    "cook_time": 8.0
+  }
+]

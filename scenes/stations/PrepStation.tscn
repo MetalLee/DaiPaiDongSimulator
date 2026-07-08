@@ -1,0 +1,21 @@
+[gd_scene load_steps=2 format=3 uid="uid://prep_station"]
+
+[ext_resource type="Script" path="res://scripts/stations/PrepStation.gd" id="1"]
+
+[node name="PrepStation" type="Node2D" groups=["stations"]]
+position = Vector2(460, 570)
+script = ExtResource("1")
+
+[node name="Block" type="ColorRect" parent="."]
+offset_left = -42.0
+offset_top = -48.0
+offset_right = 42.0
+offset_bottom = 0.0
+color = Color(0.55, 0.32, 0.14, 1)
+
+[node name="Label" type="Label" parent="."]
+offset_left = -34.0
+offset_top = -74.0
+offset_right = 66.0
+offset_bottom = -50.0
+text = "D 切配"

@@ -1,0 +1,11 @@
+[
+  {"id": "rice_noodle", "name": "河粉", "count": 30},
+  {"id": "beef", "name": "牛肉", "count": 30},
+  {"id": "bean_sprout", "name": "豆芽", "count": 30},
+  {"id": "scallion", "name": "葱", "count": 30},
+  {"id": "water_spinach", "name": "通菜", "count": 30},
+  {"id": "garlic", "name": "蒜蓉", "count": 30},
+  {"id": "rice", "name": "米", "count": 30},
+  {"id": "century_egg", "name": "皮蛋", "count": 30},
+  {"id": "pork", "name": "瘦肉", "count": 30}
+]
