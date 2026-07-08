@@ -3,7 +3,7 @@
     "id": "dry_fried_beef_ho_fun",
     "name": "干炒牛河",
     "station": "wok",
-    "ingredients": ["rice_noodle", "beef", "bean_sprout", "scallion"],
+    "ingredients": ["rice_noodle", "beef", "scallion"],
     "base_price": 48,
     "cook_time": 5.0
   },

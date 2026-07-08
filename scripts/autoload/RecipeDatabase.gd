@@ -37,6 +37,10 @@ func get_ingredient_name(ingredient_id: String) -> String:
 	return ingredients_by_id.get(ingredient_id, {}).get("name", ingredient_id)
 
 
+func ingredient_requires_prep(ingredient_id: String) -> bool:
+	return bool(ingredients_by_id.get(ingredient_id, {}).get("requires_prep", true))
+
+
 func _load_json_array(path: String) -> Array:
 	var file := FileAccess.open(path, FileAccess.READ)
 	if file == null:

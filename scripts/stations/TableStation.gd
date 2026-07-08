@@ -20,8 +20,8 @@ func interact(player) -> void:
 	if order.is_empty():
 		player.set_status("这桌暂无订单")
 		return
-	if player.held_dish["order_id"] != order["id"]:
-		player.set_status("不是这桌的菜")
+	if player.held_dish["recipe_id"] != order["recipe_id"]:
+		player.set_status("菜品不符合这桌需求")
 		return
 	OrderManager.complete_order(order["id"])
 	player.set_status("上菜成功 +$%d" % int(order["reward"]))

@@ -7,18 +7,11 @@ func _ready() -> void:
 
 
 func interact(player) -> void:
-	if player.held_dish != null:
+	var hud := get_tree().get_first_node_in_group("hud")
+	if hud == null or not hud.has_method("open_ingredient_cabinet"):
 		return
-	if player.held_ingredient != "":
-		player.set_status("已拿着 %s" % RecipeDatabase.get_ingredient_name(player.held_ingredient))
-		return
-	var ingredient_id := _find_needed_ingredient()
-	if ingredient_id == "":
-		ingredient_id = RecipeDatabase.ingredients.pick_random()["id"]
-	player.held_ingredient = ingredient_id
-	player.held_ingredient_prepped = false
-	player.refresh_hud()
-	player.set_status("取得 %s" % RecipeDatabase.get_ingredient_name(ingredient_id))
+	hud.open_ingredient_cabinet()
+	player.set_status("打开食材柜")
 
 
 func _find_needed_ingredient() -> String:

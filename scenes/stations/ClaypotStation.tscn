@@ -3,33 +3,20 @@
 [ext_resource type="Script" path="res://scripts/stations/ClaypotStation.gd" id="1"]
 
 [node name="ClaypotStation" type="Node2D" groups=["stations"]]
-position = Vector2(340, 570)
+position = Vector2(650, 570)
 script = ExtResource("1")
 
-[node name="Stove" type="ColorRect" parent="."]
-offset_left = -48.0
-offset_top = -36.0
-offset_right = 48.0
-offset_bottom = 0.0
-color = Color(0.17, 0.15, 0.13, 1)
-
-[node name="Pot" type="ColorRect" parent="."]
-offset_left = -34.0
-offset_top = -66.0
-offset_right = 34.0
-offset_bottom = -24.0
-color = Color(0.45, 0.22, 0.08, 1)
-
 [node name="Label" type="Label" parent="."]
+visible = false
 offset_left = -30.0
 offset_top = -90.0
 offset_right = 72.0
 offset_bottom = -66.0
-text = "G 煲仔"
+text = "煲仔"
 
 [node name="ProgressBar" type="ProgressBar" parent="."]
 visible = false
-offset_left = -50.0
-offset_top = -114.0
-offset_right = 50.0
-offset_bottom = -98.0
+offset_left = -90.0
+offset_top = -315.0
+offset_right = 90.0
+offset_bottom = -297.0

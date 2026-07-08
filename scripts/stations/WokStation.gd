@@ -10,6 +10,8 @@ func _ready() -> void:
 
 
 func get_prompt() -> String:
+	if cooked_dish != null:
+		return "E 取菜"
 	if is_cooking:
 		return "Space 镬气"
 	return "E 炒锅"

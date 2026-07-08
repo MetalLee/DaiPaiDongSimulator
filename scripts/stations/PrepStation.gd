@@ -14,6 +14,9 @@ func interact(player) -> void:
 	if player.held_ingredient == "":
 		player.set_status("需要先拿食材")
 		return
+	if not RecipeDatabase.ingredient_requires_prep(player.held_ingredient):
+		player.set_status("%s 无需切配" % RecipeDatabase.get_ingredient_name(player.held_ingredient))
+		return
 	if player.held_ingredient_prepped:
 		player.set_status("食材已切配")
 		return
