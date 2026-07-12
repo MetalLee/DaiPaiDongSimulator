@@ -1,0 +1,102 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/Debug/DebugPanel.cs" id="1"]
+
+[node name="DebugPanel" type="CanvasLayer"]
+layer = 100
+script = ExtResource("1")
+
+[node name="Panel" type="PanelContainer" parent="."]
+unique_name_in_owner = true
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -500.0
+offset_top = 26.0
+offset_right = -26.0
+offset_bottom = 330.0
+grow_horizontal = 0
+mouse_filter = 2
+theme_override_font_sizes/font_size = 18
+
+[node name="Margin" type="MarginContainer" parent="Panel"]
+layout_mode = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 20
+
+[node name="Rows" type="VBoxContainer" parent="Panel/Margin"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Title" type="Label" parent="Panel/Margin/Rows"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.76, 0.28, 1)
+theme_override_font_sizes/font_size = 24
+text = "DEBUG · F3 toggle · Esc close"
+
+[node name="Separator" type="HSeparator" parent="Panel/Margin/Rows"]
+layout_mode = 2
+
+[node name="SceneRow" type="HBoxContainer" parent="Panel/Margin/Rows"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Panel/Margin/Rows/SceneRow"]
+custom_minimum_size = Vector2(135, 0)
+layout_mode = 2
+text = "Scene"
+
+[node name="SceneValue" type="Label" parent="Panel/Margin/Rows/SceneRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "<none>"
+
+[node name="ClockRow" type="HBoxContainer" parent="Panel/Margin/Rows"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Panel/Margin/Rows/ClockRow"]
+custom_minimum_size = Vector2(135, 0)
+layout_mode = 2
+text = "Clock"
+
+[node name="ClockValue" type="Label" parent="Panel/Margin/Rows/ClockRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Paused"
+
+[node name="ContentRow" type="HBoxContainer" parent="Panel/Margin/Rows"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Panel/Margin/Rows/ContentRow"]
+custom_minimum_size = Vector2(135, 0)
+layout_mode = 2
+text = "Content"
+
+[node name="ContentValue" type="Label" parent="Panel/Margin/Rows/ContentRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0 entries"
+
+[node name="SettingsRow" type="HBoxContainer" parent="Panel/Margin/Rows"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Panel/Margin/Rows/SettingsRow"]
+custom_minimum_size = Vector2(135, 0)
+layout_mode = 2
+text = "Settings"
+
+[node name="SettingsValue" type="Label" parent="Panel/Margin/Rows/SettingsRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "defaults"
+
+[node name="Notice" type="Label" parent="Panel/Margin/Rows"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.76, 0.8, 0.9, 1)
+text = "Read-only diagnostics. Never required for gameplay."
+autowrap_mode = 2

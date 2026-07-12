@@ -1,0 +1,6 @@
+Godot executable does not point to a file: Z:\missing\godot.exe
+At D:\Codex Workspace\DaiPaiDongSimulator\tools\run_checks.ps1:42 char:13
++             throw "Godot executable does not point to a file: $Reques ...
++             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (Godot executabl...ssing\godot.exe:String) [], RuntimeException
+    + FullyQualifiedErrorId : Godot executable does not point to a file: Z:\missing\godot.exe

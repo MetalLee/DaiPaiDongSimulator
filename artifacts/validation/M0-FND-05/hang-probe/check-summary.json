@@ -1,0 +1,10 @@
+﻿{
+    "task":  "M0-FND-05",
+    "status":  "Failed",
+    "startedAtUtc":  "2026-07-12T16:31:44.6351647+00:00",
+    "finishedAtUtc":  "2026-07-12T16:31:51.3724715+00:00",
+    "lastStep":  "6/6 Godot scene smoke tests",
+    "failure":  "scene-smoke-primary timed out after 3 seconds; the process tree was terminated.",
+    "godot":  "D:\\Godot_v4.6.3-stable_mono_win64\\Godot_v4.6.3-stable_mono_win64_console.exe",
+    "godotTimeoutSeconds":  3
+}

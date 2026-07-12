@@ -1,0 +1,6 @@
+scene-smoke-primary failed with exit code 23
+At D:\Codex Workspace\DaiPaiDongSimulator\tools\run_checks.ps1:132 char:9
++         throw "$Label failed with exit code $($process.ExitCode)"
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (scene-smoke-pri...th exit code 23:String) [], RuntimeException
+    + FullyQualifiedErrorId : scene-smoke-primary failed with exit code 23

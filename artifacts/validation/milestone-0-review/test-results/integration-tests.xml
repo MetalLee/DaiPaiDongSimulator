@@ -1,0 +1,16 @@
+<testsuites>
+  <testsuite name="NightHongKong.Integration.Tests.dll" tests="2" skipped="0" failures="0" errors="0" time="0.0353194" timestamp="2026-07-12T15:02:35" hostname="DESKTOP-5EDRDK4" id="0" package="NightHongKong.Integration.Tests.dll">
+    <properties />
+    <testcase classname="NightHongKong.Integration.Tests.FoundationServicesIntegrationTests" name="ClockEventsAndSettingsPersistenceComposeAcrossServiceBoundaries" time="0.0349983" />
+    <testcase classname="NightHongKong.Integration.Tests.FoundationServicesIntegrationTests" name="DisposedSubscriptionInterruptsFutureEventDelivery" time="0.0003211" />
+    <system-out>
+Test Framework Informational Messages:
+[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v2.8.2+699d445a1a (64-bit .NET 8.0.27)
+[xUnit.net 00:00:00.04]   Discovering: NightHongKong.Integration.Tests
+[xUnit.net 00:00:00.05]   Discovered:  NightHongKong.Integration.Tests
+[xUnit.net 00:00:00.05]   Starting:    NightHongKong.Integration.Tests
+[xUnit.net 00:00:00.11]   Finished:    NightHongKong.Integration.Tests
+</system-out>
+    <system-err></system-err>
+  </testsuite>
+</testsuites>

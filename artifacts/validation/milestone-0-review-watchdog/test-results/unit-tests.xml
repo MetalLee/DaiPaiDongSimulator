@@ -1,0 +1,57 @@
+<testsuites>
+  <testsuite name="NightHongKong.Core.Tests.dll" tests="43" skipped="0" failures="0" errors="0" time="0.08555640000000003" timestamp="2026-07-12T16:32:29" hostname="DESKTOP-5EDRDK4" id="0" package="NightHongKong.Core.Tests.dll">
+    <properties />
+    <testcase classname="NightHongKong.Core.Tests.ContentModelValidatorTests" name="Validate_WithInvalidContentId_ReportsInvalidId(id: &quot;Bad Id&quot;)" time="0.0025680" />
+    <testcase classname="NightHongKong.Core.Tests.StableIdTests" name="EmptyOrMalformedIds_AreRejected" time="0.0022954" />
+    <testcase classname="NightHongKong.Core.Tests.SeededRandomSourceTests" name="NextInt_WithEmptyOrReversedRange_IsRejected(minimum: 1, maximum: 1)" time="0.0020599" />
+    <testcase classname="NightHongKong.Core.Tests.ProjectMetadataTests" name="UnsupportedResolution_IsRejected(width: 1024, height: 576)" time="0.0020675" />
+    <testcase classname="NightHongKong.Core.Tests.ModuleBoundaryTests" name="CoreAssembly_DoesNotReferenceGodot" time="0.0025621" />
+    <testcase classname="NightHongKong.Core.Tests.ContentModelValidatorTests" name="Validate_WithInvalidContentId_ReportsInvalidId(id: &quot;Recipe.MixedCase&quot;)" time="0.0001287" />
+    <testcase classname="NightHongKong.Core.Tests.ContentModelValidatorTests" name="Validate_WithInvalidContentId_ReportsInvalidId(id: &quot;&quot;)" time="0.0000041" />
+    <testcase classname="NightHongKong.Core.Tests.ProjectMetadataTests" name="UnsupportedResolution_IsRejected(width: 0, height: 0)" time="0.0001785" />
+    <testcase classname="NightHongKong.Core.Tests.ProjectMetadataTests" name="UnsupportedResolution_IsRejected(width: 1280, height: 800)" time="0.0000033" />
+    <testcase classname="NightHongKong.Core.Tests.SeededRandomSourceTests" name="NextInt_WithEmptyOrReversedRange_IsRejected(minimum: 2, maximum: 1)" time="0.0002079" />
+    <testcase classname="NightHongKong.Core.Tests.ProjectMetadataTests" name="SupportedSixteenByNineResolution_IsAccepted(width: 1280, height: 720)" time="0.0001062" />
+    <testcase classname="NightHongKong.Core.Tests.ProjectMetadataTests" name="SupportedSixteenByNineResolution_IsAccepted(width: 1920, height: 1080)" time="0.0001276" />
+    <testcase classname="NightHongKong.Core.Tests.StableIdTests" name="GeneratedIds_AreNonEmptyUniqueAndRoundTripAsText" time="0.0027071" />
+    <testcase classname="NightHongKong.Core.Tests.SeededRandomSourceTests" name="SameSeed_ProducesSameSequence" time="0.0029286" />
+    <testcase classname="NightHongKong.Core.Tests.EventStreamTests" name="Publish_NotifiesMatchingSubscribersInRegistrationOrder" time="0.0074169" />
+    <testcase classname="NightHongKong.Core.Tests.GameClockTests" name="Advance_UsesElapsedTimeAndSelectedSpeed(speed: FourX, expectedMinutes: 4)" time="0.0076534" />
+    <testcase classname="NightHongKong.Core.Tests.SeededRandomSourceTests" name="NextInt_StaysWithinExclusiveBoundsIncludingFullIntegerRange" time="0.0008779" />
+    <testcase classname="NightHongKong.Core.Tests.GameClockTests" name="Advance_UsesElapsedTimeAndSelectedSpeed(speed: TwoX, expectedMinutes: 2)" time="0.0001695" />
+    <testcase classname="NightHongKong.Core.Tests.GameClockTests" name="Advance_UsesElapsedTimeAndSelectedSpeed(speed: OneX, expectedMinutes: 1)" time="0.0000062" />
+    <testcase classname="NightHongKong.Core.Tests.EventStreamTests" name="Publish_WhenSubscriberThrows_NotifiesRemainingSubscribersAndAggregatesFailure" time="0.0008898" />
+    <testcase classname="NightHongKong.Core.Tests.ContentModelValidatorTests" name="Validate_WithRecipeStepAtWrongStation_ReportsStepAndStation" time="0.0053357" />
+    <testcase classname="NightHongKong.Core.Tests.GameClockTests" name="Advance_WithNegativeElapsedTime_IsRejectedWithoutChangingState" time="0.0012474" />
+    <testcase classname="NightHongKong.Core.Tests.ContentModelValidatorTests" name="Validate_WithMissingPrerequisite_ReportsMissingAndUnreachableStep" time="0.0003073" />
+    <testcase classname="NightHongKong.Core.Tests.EventStreamTests" name="Dispose_IsIdempotentAndInterruptsFutureDelivery" time="0.0012581" />
+    <testcase classname="NightHongKong.Core.Tests.GameClockTests" name="Advance_PublishesOnlyAfterCrossingWholeMinuteBoundary" time="0.0004857" />
+    <testcase classname="NightHongKong.Core.Tests.ContentModelValidatorTests" name="Validate_WithCompleteReferencesAndAcyclicRecipe_ReturnsNoErrors" time="0.0005214" />
+    <testcase classname="NightHongKong.Core.Tests.ContentModelValidatorTests" name="Validate_WithRecipeCycle_ReportsCycle" time="0.0001765" />
+    <testcase classname="NightHongKong.Core.Tests.ContentModelValidatorTests" name="Validate_WithDuplicateGlobalId_ReportsBothSourcePaths" time="0.0003604" />
+    <testcase classname="NightHongKong.Core.Tests.GameClockTests" name="SetSpeed_WithUnsupportedValue_IsRejected" time="0.0012300" />
+    <testcase classname="NightHongKong.Core.Tests.ContentModelValidatorTests" name="Validate_WithMissingCrossReference_ReportsFieldAndTarget" time="0.0004344" />
+    <testcase classname="NightHongKong.Core.Tests.GameClockTests" name="Advance_WhenPaused_DoesNotAdvanceOrPublish" time="0.0001414" />
+    <testcase classname="NightHongKong.Core.Tests.SettingsServiceTests" name="Load_WhenFileIsCorruptUnsupportedOrOutOfRange_ReturnsSafeDefaults(json: &quot;null&quot;)" time="0.0199806" />
+    <testcase classname="NightHongKong.Core.Tests.SettingsServiceTests" name="Load_WhenFileIsCorruptUnsupportedOrOutOfRange_ReturnsSafeDefaults(json: &quot;{not-json&quot;)" time="0.0024715" />
+    <testcase classname="NightHongKong.Core.Tests.SettingsServiceTests" name="Load_WhenFileIsCorruptUnsupportedOrOutOfRange_ReturnsSafeDefaults(json: &quot;{\&quot;schemaVersion\&quot;:1,\&quot;masterVolume\&quot;:2.0}&quot;)" time="0.0052929" />
+    <testcase classname="NightHongKong.Core.Tests.SettingsServiceTests" name="Load_WhenFileIsCorruptUnsupportedOrOutOfRange_ReturnsSafeDefaults(json: &quot;{\&quot;schemaVersion\&quot;:999,\&quot;masterVolume\&quot;:1.0}&quot;)" time="0.0015617" />
+    <testcase classname="NightHongKong.Core.Tests.SettingsServiceTests" name="LogLevelPolicy_FiltersByMinimumLevel(messageLevel: Error, minimumLevel: Warning, expected: True)" time="0.0011435" />
+    <testcase classname="NightHongKong.Core.Tests.SettingsServiceTests" name="LogLevelPolicy_FiltersByMinimumLevel(messageLevel: Info, minimumLevel: Info, expected: True)" time="0.0001550" />
+    <testcase classname="NightHongKong.Core.Tests.SettingsServiceTests" name="LogLevelPolicy_FiltersByMinimumLevel(messageLevel: Error, minimumLevel: Off, expected: False)" time="0.0000023" />
+    <testcase classname="NightHongKong.Core.Tests.SettingsServiceTests" name="LogLevelPolicy_FiltersByMinimumLevel(messageLevel: Debug, minimumLevel: Info, expected: False)" time="0.0000007" />
+    <testcase classname="NightHongKong.Core.Tests.SettingsServiceTests" name="SaveThenLoad_RoundTripsValidatedSettings" time="0.0056210" />
+    <testcase classname="NightHongKong.Core.Tests.SettingsServiceTests" name="Save_WhenCancelled_PreservesPreviousFileAndRemovesTemporaryFile" time="0.0018785" />
+    <testcase classname="NightHongKong.Core.Tests.SettingsServiceTests" name="Load_WhenFileIsMissing_ReturnsDefaultsWithoutWarning" time="0.0004432" />
+    <testcase classname="NightHongKong.Core.Tests.SettingsServiceTests" name="Save_WithInvalidSettings_IsRejectedBeforeTouchingDisk" time="0.0005486" />
+    <system-out>
+Test Framework Informational Messages:
+[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v2.8.2+699d445a1a (64-bit .NET 8.0.27)
+[xUnit.net 00:00:00.03]   Discovering: NightHongKong.Core.Tests
+[xUnit.net 00:00:00.05]   Discovered:  NightHongKong.Core.Tests
+[xUnit.net 00:00:00.06]   Starting:    NightHongKong.Core.Tests
+[xUnit.net 00:00:00.12]   Finished:    NightHongKong.Core.Tests
+</system-out>
+    <system-err></system-err>
+  </testsuite>
+</testsuites>

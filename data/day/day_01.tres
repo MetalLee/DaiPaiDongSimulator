@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="DayDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/Content/Definitions/DayDefinition.cs" id="1"]
+
+[resource]
+script = ExtResource("1")
+Id = "day_01"
+DisplayName = "第一天"
+DifficultyId = "difficulty_standard"
+PreparationStartMinute = 1020
+OpeningMinute = 1050
+StopNewCustomersMinute = 1320
+LastOrderMinute = 1350

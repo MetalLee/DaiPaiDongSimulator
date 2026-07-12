@@ -1,0 +1,6 @@
+SceneSmokeScene must be a workspace-relative path without '..': ../outside.tscn
+At D:\Codex Workspace\DaiPaiDongSimulator\tools\run_checks.ps1:25 char:9
++         throw "$Label must be a workspace-relative path without '..': ...
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (SceneSmokeScene...../outside.tscn:String) [], RuntimeException
+    + FullyQualifiedErrorId : SceneSmokeScene must be a workspace-relative path without '..': ../outside.tscn

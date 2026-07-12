@@ -1,0 +1,135 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/Gameplay/Restaurant/RestaurantRoot.cs" id="1"]
+
+[node name="Restaurant" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="CityNight" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.04, 0.055, 0.13, 1)
+
+[node name="BuildingSilhouette" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -760.0
+grow_horizontal = 2
+grow_vertical = 0
+color = Color(0.075, 0.065, 0.12, 1)
+
+[node name="KitchenZone" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 0.0
+anchor_top = 0.5
+anchor_right = 0.0
+anchor_bottom = 0.5
+offset_left = 70.0
+offset_top = -340.0
+offset_right = 890.0
+offset_bottom = 350.0
+grow_horizontal = 0
+grow_vertical = 2
+color = Color(0.25, 0.105, 0.045, 1)
+
+[node name="DiningZone" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -970.0
+offset_top = -340.0
+offset_right = -70.0
+offset_bottom = 350.0
+grow_horizontal = 0
+grow_vertical = 2
+color = Color(0.095, 0.11, 0.19, 1)
+
+[node name="KitchenLabel" type="Label" parent="."]
+layout_mode = 0
+offset_left = 110.0
+offset_top = 260.0
+offset_right = 850.0
+offset_bottom = 370.0
+theme_override_colors/font_color = Color(1, 0.73, 0.27, 1)
+theme_override_font_sizes/font_size = 42
+text = "暖色厨房区\n工位将在 M1 纵向切片接入"
+horizontal_alignment = 1
+
+[node name="DiningLabel" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -930.0
+offset_top = 260.0
+offset_right = -110.0
+offset_bottom = 370.0
+grow_horizontal = 0
+theme_override_colors/font_color = Color(0.75, 0.82, 1, 1)
+theme_override_font_sizes/font_size = 42
+text = "冷色夜景餐区\n桌位与顾客将在 M1 接入"
+horizontal_alignment = 1
+
+[node name="Header" type="PanelContainer" parent="."]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 92.0
+grow_horizontal = 2
+
+[node name="HeaderMargin" type="MarginContainer" parent="Header"]
+layout_mode = 2
+theme_override_constants/margin_left = 30
+theme_override_constants/margin_top = 18
+theme_override_constants/margin_right = 30
+theme_override_constants/margin_bottom = 18
+
+[node name="HeaderRow" type="HBoxContainer" parent="Header/HeaderMargin"]
+layout_mode = 2
+
+[node name="Title" type="Label" parent="Header/HeaderMargin/HeaderRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 28
+text = "空餐厅 · M0 Foundation Harness"
+
+[node name="ReturnButton" type="Button" parent="Header/HeaderMargin/HeaderRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(220, 52)
+layout_mode = 2
+text = "返回主菜单  Esc"
+
+[node name="Notice" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -530.0
+offset_top = -105.0
+offset_right = 530.0
+offset_bottom = -36.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.93, 0.89, 0.77, 1)
+theme_override_font_sizes/font_size = 22
+text = "这是可交互的分层占位场景，不使用概念图充当背景；正式玩法从 M1-VS-01 开始。"
+horizontal_alignment = 1

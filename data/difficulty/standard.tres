@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="DifficultyDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/Content/Definitions/DifficultyDefinition.cs" id="1"]
+
+[resource]
+script = ExtResource("1")
+Id = "difficulty_standard"
+DisplayName = "标准"
+CustomerArrivalMultiplier = 1.0
+PatienceMultiplier = 1.0
+EconomyMultiplier = 1.0

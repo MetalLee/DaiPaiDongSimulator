@@ -1,0 +1,20 @@
+<Project Sdk="Godot.NET.Sdk/4.6.3">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>NightHongKong.DaiPaiDong</RootNamespace>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="src/App/**/*.cs" />
+    <Compile Include="src/Content/**/*.cs" />
+    <Compile Include="src/Gameplay/**/*.cs" />
+    <Compile Include="src/Presentation/**/*.cs" />
+    <Compile Include="src/UI/**/*.cs" />
+    <Compile Include="src/Debug/**/*.cs" />
+    <Compile Include="tests/scenes/**/*.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="src/Core/NightHongKong.Core.csproj" />
+  </ItemGroup>
+</Project>
